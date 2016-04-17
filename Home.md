@@ -1,1 +1,2 @@
-Welcome to the ImdbWatchlist wiki!
+Table of contents:
+- [[Detailed installation guide]].
